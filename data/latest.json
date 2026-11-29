@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T06:50:17.526230+00:00",
+  "updated_at": "2026-11-29T06:12:18.696716+00:00",
   "phase": {
     "status": "strong_buy",
     "score": 4,
@@ -139,9 +139,9 @@
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3639.6,
-      "change": 103.8,
-      "change_pct": 2.94,
+      "value": 3668.5,
+      "change": 132.7,
+      "change_pct": 3.75,
       "signal": "green",
       "note": "안전자산 선호 시 상승"
     },
@@ -153,9 +153,9 @@
       "note": ""
     },
     "copper": {
-      "value": 5.52,
-      "change": 0.18,
-      "change_pct": 3.46,
+      "value": 5.6,
+      "change": 0.27,
+      "change_pct": 5.03,
       "signal": "green",
       "note": "경기 선행 지표"
     },
@@ -257,19 +257,19 @@
       "date": "2026-12-04",
       "event": "고용",
       "desc": "비농업 고용·실업률",
-      "days_until": 6
+      "days_until": 5
     },
     {
       "date": "2026-12-10",
       "event": "CPI",
       "desc": "11월 소비자물가지수",
-      "days_until": 12
+      "days_until": 11
     },
     {
       "date": "2026-12-16",
       "event": "FOMC",
       "desc": "FOMC 금리 결정",
-      "days_until": 18
+      "days_until": 17
     }
   ]
 }
