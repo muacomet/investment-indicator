@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:19:43.585426+00:00",
+  "updated_at": "2026-12-01T14:07:39.013087+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -130,40 +130,40 @@
       "signal": "red",
       "note": "미국 배당성장 ETF"
     },
+    "dxy": {
+      "value": 104.37,
+      "change": -0.02,
+      "change_pct": -0.02,
+      "signal": "green",
+      "note": "6개 주요 통화 대비 달러 가치"
+    },
     "gold": {
-      "value": 3645.5,
-      "change": 5.9,
-      "change_pct": 0.16,
+      "value": 3669.8,
+      "change": 4.0,
+      "change_pct": 0.11,
       "signal": "green",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 83.05,
-      "change": -0.03,
-      "change_pct": -0.04,
-      "signal": "green",
+      "value": 84.93,
+      "change": 2.53,
+      "change_pct": 3.07,
+      "signal": "yellow",
       "note": ""
     },
     "copper": {
-      "value": 5.58,
-      "change": 0.06,
-      "change_pct": 1.14,
+      "value": 5.62,
+      "change": 0.16,
+      "change_pct": 2.96,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 27308.25,
-      "change": 543.25,
-      "change_pct": 2.03,
+      "value": 27236.75,
+      "change": 136.25,
+      "change_pct": 0.5,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
-    },
-    "dxy": {
-      "value": 104.36,
-      "change": -0.03,
-      "change_pct": -0.03,
-      "signal": "green",
-      "note": "6개 주요 통화 대비 달러 가치"
     },
     "kospi": {
       "value": 5221.17,
@@ -173,16 +173,16 @@
       "note": ""
     },
     "kr2y": {
-      "value": 3.71,
-      "change": -0.01,
-      "change_pct": -0.27,
+      "value": 3.72,
+      "change": 0.015,
+      "change_pct": 0.4,
       "signal": "yellow",
       "note": ""
     },
     "kr10y": {
-      "value": 3.84,
-      "change": 0.009,
-      "change_pct": 0.23,
+      "value": 3.86,
+      "change": 0.019,
+      "change_pct": 0.49,
       "signal": "yellow",
       "note": ""
     },
@@ -230,10 +230,10 @@
   },
   "volume": {
     "sp500": {
-      "volume": 4565890000,
-      "volume_avg_20d": 5416477000,
-      "volume_ratio": 0.84,
-      "up_day_avg_vol": 5302497407,
+      "volume": 6776830000,
+      "volume_avg_20d": 5527024000,
+      "volume_ratio": 1.23,
+      "up_day_avg_vol": 5384384074,
       "down_day_avg_vol": 5297823428
     },
     "qqq": {
