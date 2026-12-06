@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:37:16.332139+00:00",
+  "updated_at": "2026-12-06T06:28:28.008347+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -153,10 +153,10 @@
       "note": ""
     },
     "copper": {
-      "value": 5.58,
-      "change": -0.04,
-      "change_pct": -0.71,
-      "signal": "yellow",
+      "value": 5.66,
+      "change": 0.04,
+      "change_pct": 0.67,
+      "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
@@ -257,13 +257,13 @@
       "date": "2026-12-10",
       "event": "CPI",
       "desc": "11월 소비자물가지수",
-      "days_until": 5
+      "days_until": 4
     },
     {
       "date": "2026-12-16",
       "event": "FOMC",
       "desc": "FOMC 금리 결정",
-      "days_until": 11
+      "days_until": 10
     }
   ]
 }
