@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-07T20:01:35.759132+00:00",
+  "updated_at": "2026-12-08T02:40:58.824766+00:00",
   "phase": {
     "status": "buy",
-    "score": 2,
+    "score": 3,
     "reasons": [
       "VIX 21.7 안정 (추가 하락 여력 제한)",
       "RRP 0.7B$ 소진 (유동성 시장 유입)",
-      "10Y-기준금리 스프레드 1.08% 정상 (경기 확장)",
+      "10Y-기준금리 스프레드 1.01% 정상 (경기 확장)",
+      "금·국채 동반 상승 (안전자산 선호 → 바닥 신호)",
       "M2 증가 추세 (유동성 확대)",
-      "S&P 500 -1.2% 하락"
+      "S&P 500 -1.0% 하락"
     ]
   },
   "indicators": {
@@ -20,16 +21,16 @@
       "note": "20 안정 / 25 불안 / 30 위험 / 60 패닉"
     },
     "us10y": {
-      "value": 5.08,
-      "change": 0.01,
-      "change_pct": 0.2,
+      "value": 5.01,
+      "change": -0.07,
+      "change_pct": -1.38,
       "signal": "red",
       "note": "기준금리 +0.5~1%가 정상"
     },
     "us2y": {
-      "value": 4.86,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "value": 4.79,
+      "change": -0.07,
+      "change_pct": -1.44,
       "signal": "yellow",
       "note": ""
     },
@@ -104,65 +105,65 @@
       "note": "5% 이상 건전"
     },
     "sp500": {
-      "value": 7207.24,
-      "change": -89.83,
-      "change_pct": -1.23,
+      "value": 7222.54,
+      "change": -74.53,
+      "change_pct": -1.02,
       "signal": "red",
       "note": ""
     },
     "nasdaq": {
-      "value": 23758.72,
-      "change": -428.05,
-      "change_pct": -1.77,
+      "value": 23826.04,
+      "change": -360.74,
+      "change_pct": -1.49,
       "signal": "red",
       "note": ""
     },
     "qqq": {
-      "value": 642.19,
-      "change": -12.22,
-      "change_pct": -1.87,
+      "value": 644.16,
+      "change": -10.25,
+      "change_pct": -1.57,
       "signal": "red",
       "note": "나스닥100 추종 ETF"
     },
     "schd": {
-      "value": 35.49,
-      "change": -0.22,
-      "change_pct": -0.6,
+      "value": 35.47,
+      "change": -0.24,
+      "change_pct": -0.67,
       "signal": "red",
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 104.65,
-      "change": -0.25,
-      "change_pct": -0.24,
+      "value": 104.72,
+      "change": -0.18,
+      "change_pct": -0.17,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3793.5,
-      "change": 10.2,
-      "change_pct": 0.27,
+      "value": 3809.0,
+      "change": 25.7,
+      "change_pct": 0.68,
       "signal": "green",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 81.46,
-      "change": -1.69,
-      "change_pct": -2.03,
+      "value": 81.19,
+      "change": -1.96,
+      "change_pct": -2.36,
       "signal": "green",
       "note": ""
     },
     "copper": {
-      "value": 5.56,
-      "change": -0.01,
-      "change_pct": -0.26,
-      "signal": "yellow",
+      "value": 5.64,
+      "change": 0.06,
+      "change_pct": 1.15,
+      "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 26415.5,
-      "change": -522.25,
-      "change_pct": -1.94,
+      "value": 26645.5,
+      "change": -292.25,
+      "change_pct": -1.08,
       "signal": "red",
       "note": "나스닥100 선물 실시간"
     },
@@ -188,9 +189,9 @@
       "note": ""
     },
     "usdkrw": {
-      "value": 1317.3,
-      "change": -3.7,
-      "change_pct": -0.28,
+      "value": 1315.2,
+      "change": -2.1,
+      "change_pct": -0.16,
       "signal": "green",
       "note": "환율 상승 = 원화 약세"
     },
@@ -213,43 +214,43 @@
     "sp500": {
       "consecutive_up": 0,
       "ath": 7818.93,
-      "ath_distance_pct": -7.83,
-      "daily_change_pct": -1.24
+      "ath_distance_pct": -7.63,
+      "daily_change_pct": -1.02
     },
     "qqq": {
       "consecutive_up": 0,
       "ath": 759.66,
-      "ath_distance_pct": -15.46,
-      "daily_change_pct": -1.87
+      "ath_distance_pct": -15.2,
+      "daily_change_pct": -1.57
     },
     "schd": {
       "consecutive_up": 0,
       "ath": 36.21,
-      "ath_distance_pct": -1.97,
-      "daily_change_pct": -0.6
+      "ath_distance_pct": -2.04,
+      "daily_change_pct": -0.67
     }
   },
   "volume": {
     "sp500": {
-      "volume": 1962058000,
-      "volume_avg_20d": 5090604900,
-      "volume_ratio": 0.39,
+      "volume": 3197399000,
+      "volume_avg_20d": 5152371950,
+      "volume_ratio": 0.62,
       "up_day_avg_vol": 5446704444,
-      "down_day_avg_vol": 5233849388
+      "down_day_avg_vol": 5268164416
     },
     "qqq": {
-      "volume": 28634408,
-      "volume_avg_20d": 54423285,
-      "volume_ratio": 0.53,
+      "volume": 39286000,
+      "volume_avg_20d": 54972985,
+      "volume_ratio": 0.71,
       "up_day_avg_vol": 40208836,
-      "down_day_avg_vol": 49667285
+      "down_day_avg_vol": 50000436
     },
     "schd": {
-      "volume": 21121621,
-      "volume_avg_20d": 25966106,
-      "volume_ratio": 0.81,
-      "up_day_avg_vol": 24343965,
-      "down_day_avg_vol": 24353429
+      "volume": 27075400,
+      "volume_avg_20d": 26267285,
+      "volume_ratio": 1.03,
+      "up_day_avg_vol": 24346146,
+      "down_day_avg_vol": 24545487
     }
   },
   "calendar": [
@@ -257,13 +258,13 @@
       "date": "2026-12-10",
       "event": "CPI",
       "desc": "11월 소비자물가지수",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "date": "2026-12-16",
       "event": "FOMC",
       "desc": "FOMC 금리 결정",
-      "days_until": 9
+      "days_until": 8
     }
   ]
 }
