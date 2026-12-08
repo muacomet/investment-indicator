@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:43:16.781993+00:00",
+  "updated_at": "2026-12-08T23:50:21.418870+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -33,9 +33,9 @@
       "note": ""
     },
     "spread_2_10": {
-      "value": 0.22,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "value": 0.18,
+      "change": -0.04,
+      "change_pct": -18.18,
       "signal": "green",
       "note": "역전 시 경기침체 경고"
     },
@@ -131,37 +131,37 @@
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 104.74,
-      "change": 0.1,
-      "change_pct": 0.09,
+      "value": 104.75,
+      "change": 0.11,
+      "change_pct": 0.11,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3782.0,
-      "change": -2.8,
-      "change_pct": -0.07,
+      "value": 3776.0,
+      "change": -8.8,
+      "change_pct": -0.23,
       "signal": "yellow",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 82.3,
-      "change": 0.71,
-      "change_pct": 0.87,
+      "value": 82.15,
+      "change": 0.56,
+      "change_pct": 0.69,
       "signal": "green",
       "note": ""
     },
     "copper": {
-      "value": 5.59,
-      "change": 0.12,
-      "change_pct": 2.14,
+      "value": 5.56,
+      "change": 0.09,
+      "change_pct": 1.71,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 26687.75,
-      "change": 197.0,
-      "change_pct": 0.74,
+      "value": 26592.5,
+      "change": 101.75,
+      "change_pct": 0.38,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
     },
@@ -237,17 +237,17 @@
       "down_day_avg_vol": 5333882571
     },
     "qqq": {
-      "volume": 31247443,
-      "volume_avg_20d": 53801972,
-      "volume_ratio": 0.58,
-      "up_day_avg_vol": 39919759,
+      "volume": 32382233,
+      "volume_avg_20d": 53858711,
+      "volume_ratio": 0.6,
+      "up_day_avg_vol": 39956365,
       "down_day_avg_vol": 50734028
     },
     "schd": {
-      "volume": 23851747,
-      "volume_avg_20d": 25951002,
+      "volume": 23902659,
+      "volume_avg_20d": 25953547,
       "volume_ratio": 0.92,
-      "up_day_avg_vol": 24331165,
+      "up_day_avg_vol": 24332707,
       "down_day_avg_vol": 24503300
     }
   },
