@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T00:34:16.103385+00:00",
+  "updated_at": "2026-12-10T03:47:25.042650+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -125,45 +125,45 @@
     },
     "schd": {
       "value": 35.18,
-      "change": -0.39,
-      "change_pct": -1.1,
+      "change": -0.11,
+      "change_pct": -0.31,
       "signal": "red",
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 104.58,
-      "change": -0.16,
-      "change_pct": -0.15,
+      "value": 104.64,
+      "change": -0.1,
+      "change_pct": -0.09,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3838.9,
-      "change": 41.8,
-      "change_pct": 1.1,
+      "value": 3808.5,
+      "change": 11.4,
+      "change_pct": 0.3,
       "signal": "green",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 82.15,
-      "change": -0.14,
-      "change_pct": -0.17,
+      "value": 81.79,
+      "change": -0.5,
+      "change_pct": -0.61,
       "signal": "green",
       "note": ""
     },
+    "nq_futures": {
+      "value": 26589.75,
+      "change": -123.25,
+      "change_pct": -0.46,
+      "signal": "red",
+      "note": "나스닥100 선물 실시간"
+    },
     "copper": {
-      "value": 5.67,
-      "change": 0.16,
-      "change_pct": 2.99,
+      "value": 5.62,
+      "change": 0.05,
+      "change_pct": 0.82,
       "signal": "green",
       "note": "경기 선행 지표"
-    },
-    "nq_futures": {
-      "value": 26960.5,
-      "change": 247.5,
-      "change_pct": 0.93,
-      "signal": "green",
-      "note": "나스닥100 선물 실시간"
     },
     "kospi": {
       "value": 5260.88,
@@ -187,9 +187,9 @@
       "note": ""
     },
     "usdkrw": {
-      "value": 1316.8,
-      "change": 1.6,
-      "change_pct": 0.12,
+      "value": 1320.0,
+      "change": 3.2,
+      "change_pct": 0.24,
       "signal": "yellow",
       "note": "환율 상승 = 원화 약세"
     },
@@ -237,18 +237,18 @@
       "down_day_avg_vol": 5346835000
     },
     "qqq": {
-      "volume": 43752978,
-      "volume_avg_20d": 54140843,
-      "volume_ratio": 0.81,
-      "up_day_avg_vol": 40097974,
+      "volume": 44451600,
+      "volume_avg_20d": 54175775,
+      "volume_ratio": 0.82,
+      "up_day_avg_vol": 40119806,
       "down_day_avg_vol": 51357241
     },
     "schd": {
-      "volume": 26465041,
-      "volume_avg_20d": 25893172,
-      "volume_ratio": 1.02,
+      "volume": 26556400,
+      "volume_avg_20d": 25897740,
+      "volume_ratio": 1.03,
       "up_day_avg_vol": 24350021,
-      "down_day_avg_vol": 24665904
+      "down_day_avg_vol": 24668950
     }
   },
   "calendar": [
