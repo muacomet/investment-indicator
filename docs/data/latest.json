@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:00:53.915282+00:00",
+  "updated_at": "2026-12-13T12:17:09.038275+00:00",
   "phase": {
     "status": "buy",
     "score": 3,
@@ -152,9 +152,9 @@
       "note": ""
     },
     "copper": {
-      "value": 5.39,
-      "change": -0.09,
-      "change_pct": -1.57,
+      "value": 5.46,
+      "change": -0.01,
+      "change_pct": -0.2,
       "signal": "yellow",
       "note": "경기 선행 지표"
     },
@@ -256,7 +256,7 @@
       "date": "2026-12-16",
       "event": "FOMC",
       "desc": "FOMC 금리 결정",
-      "days_until": 4
+      "days_until": 3
     }
   ]
 }
