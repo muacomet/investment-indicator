@@ -1,22 +1,21 @@
 {
-  "updated_at": "2026-12-16T06:10:59.051036+00:00",
+  "updated_at": "2026-12-16T15:47:01.598943+00:00",
   "phase": {
     "status": "buy",
-    "score": 2,
+    "score": 3,
     "reasons": [
-      "VIX 24.6 안정 (추가 하락 여력 제한)",
+      "VIX 25.4 불안",
       "RRP 0.3B$ 소진 (유동성 시장 유입)",
       "10Y-기준금리 스프레드 0.61% 정상 (경기 확장)",
-      "M2 증가 추세 (유동성 확대)",
-      "S&P 500 -1.1% 하락"
+      "M2 증가 추세 (유동성 확대)"
     ]
   },
   "indicators": {
     "vix": {
-      "value": 24.61,
-      "change": 1.36,
-      "change_pct": 5.85,
-      "signal": "yellow",
+      "value": 25.4,
+      "change": 0.79,
+      "change_pct": 3.21,
+      "signal": "orange",
       "note": "20 안정 / 25 불안 / 30 위험 / 60 패닉"
     },
     "us10y": {
@@ -104,65 +103,65 @@
       "note": "5% 이상 건전"
     },
     "sp500": {
-      "value": 6984.58,
-      "change": -81.59,
-      "change_pct": -1.15,
-      "signal": "red",
+      "value": 6909.62,
+      "change": 16.16,
+      "change_pct": 0.23,
+      "signal": "green",
       "note": ""
     },
     "nasdaq": {
-      "value": 23308.75,
-      "change": -279.21,
-      "change_pct": -1.18,
-      "signal": "red",
+      "value": 23194.52,
+      "change": 88.09,
+      "change_pct": 0.38,
+      "signal": "green",
       "note": ""
     },
     "qqq": {
-      "value": 631.8,
-      "change": -8.77,
-      "change_pct": -1.37,
-      "signal": "red",
+      "value": 632.1,
+      "change": 5.57,
+      "change_pct": 0.89,
+      "signal": "green",
       "note": "나스닥100 추종 ETF"
     },
     "schd": {
-      "value": 33.63,
-      "change": -0.39,
-      "change_pct": -1.15,
+      "value": 32.99,
+      "change": -0.05,
+      "change_pct": -0.15,
       "signal": "red",
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 106.02,
-      "change": 0.1,
-      "change_pct": 0.1,
+      "value": 106.42,
+      "change": 0.7,
+      "change_pct": 0.66,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3703.5,
-      "change": -34.6,
-      "change_pct": -0.93,
+      "value": 3648.7,
+      "change": -89.4,
+      "change_pct": -2.39,
       "signal": "yellow",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 76.4,
-      "change": 0.32,
-      "change_pct": 0.42,
+      "value": 77.81,
+      "change": 1.73,
+      "change_pct": 2.27,
       "signal": "green",
       "note": ""
     },
     "copper": {
-      "value": 5.32,
-      "change": 0.08,
-      "change_pct": 1.54,
+      "value": 5.31,
+      "change": 0.06,
+      "change_pct": 1.23,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 26275.5,
-      "change": 527.0,
-      "change_pct": 2.05,
+      "value": 26240.0,
+      "change": 491.5,
+      "change_pct": 1.91,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
     },
@@ -174,16 +173,16 @@
       "note": ""
     },
     "kr2y": {
-      "value": 3.65,
-      "change": -0.011,
-      "change_pct": -0.3,
+      "value": 3.6,
+      "change": -0.055,
+      "change_pct": -1.51,
       "signal": "yellow",
       "note": ""
     },
     "kr10y": {
-      "value": 3.59,
-      "change": -0.035,
-      "change_pct": -0.97,
+      "value": 3.57,
+      "change": -0.015,
+      "change_pct": -0.42,
       "signal": "yellow",
       "note": ""
     },
@@ -211,45 +210,45 @@
   },
   "momentum": {
     "sp500": {
-      "consecutive_up": 0,
+      "consecutive_up": 1,
       "ath": 7818.93,
-      "ath_distance_pct": -10.67,
-      "daily_change_pct": -1.15
+      "ath_distance_pct": -11.62,
+      "daily_change_pct": 0.24
     },
     "qqq": {
-      "consecutive_up": 0,
+      "consecutive_up": 1,
       "ath": 759.66,
-      "ath_distance_pct": -16.83,
-      "daily_change_pct": -1.37
+      "ath_distance_pct": -16.78,
+      "daily_change_pct": 0.9
     },
     "schd": {
       "consecutive_up": 0,
       "ath": 36.21,
-      "ath_distance_pct": -7.13,
-      "daily_change_pct": -1.15
+      "ath_distance_pct": -8.89,
+      "daily_change_pct": -0.15
     }
   },
   "volume": {
     "sp500": {
-      "volume": 5560250000,
-      "volume_avg_20d": 5416961500,
-      "volume_ratio": 1.03,
-      "up_day_avg_vol": 5488106551,
-      "down_day_avg_vol": 5374153333
+      "volume": 796181245,
+      "volume_avg_20d": 5230900062,
+      "volume_ratio": 0.15,
+      "up_day_avg_vol": 5331709041,
+      "down_day_avg_vol": 5386682647
     },
     "qqq": {
-      "volume": 38952900,
-      "volume_avg_20d": 55615415,
-      "volume_ratio": 0.7,
-      "up_day_avg_vol": 41186874,
-      "down_day_avg_vol": 52513229
+      "volume": 14421234,
+      "volume_avg_20d": 53490951,
+      "volume_ratio": 0.27,
+      "up_day_avg_vol": 40350447,
+      "down_day_avg_vol": 52195950
     },
     "schd": {
-      "volume": 41568300,
-      "volume_avg_20d": 28004075,
-      "volume_ratio": 1.48,
+      "volume": 9814953,
+      "volume_avg_20d": 27815227,
+      "volume_ratio": 0.35,
       "up_day_avg_vol": 24585919,
-      "down_day_avg_vol": 26014058
+      "down_day_avg_vol": 25845656
     }
   },
   "calendar": [
