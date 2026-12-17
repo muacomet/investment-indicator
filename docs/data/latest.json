@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:51:09.768855+00:00",
+  "updated_at": "2026-12-17T04:34:41.838753+00:00",
   "phase": {
     "status": "buy",
     "score": 3,
@@ -117,17 +117,17 @@
       "note": ""
     },
     "qqq": {
-      "value": 626.53,
-      "change": -5.27,
-      "change_pct": -0.83,
-      "signal": "red",
+      "value": 638.94,
+      "change": 12.41,
+      "change_pct": 1.98,
+      "signal": "green",
       "note": "나스닥100 추종 ETF"
     },
     "schd": {
-      "value": 33.04,
-      "change": -0.59,
-      "change_pct": -1.75,
-      "signal": "red",
+      "value": 33.17,
+      "change": 0.13,
+      "change_pct": 0.39,
+      "signal": "green",
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
@@ -138,30 +138,30 @@
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3691.0,
-      "change": -47.1,
-      "change_pct": -1.26,
+      "value": 3700.3,
+      "change": -37.8,
+      "change_pct": -1.01,
       "signal": "yellow",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 79.13,
-      "change": 3.05,
-      "change_pct": 4.01,
+      "value": 79.9,
+      "change": 3.82,
+      "change_pct": 5.02,
       "signal": "yellow",
       "note": ""
     },
     "copper": {
       "value": 5.42,
-      "change": 0.18,
-      "change_pct": 3.44,
+      "change": 0.17,
+      "change_pct": 3.33,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 26634.75,
-      "change": 886.25,
-      "change_pct": 3.44,
+      "value": 26772.25,
+      "change": 1023.75,
+      "change_pct": 3.98,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
     },
@@ -216,16 +216,16 @@
       "daily_change_pct": 1.17
     },
     "qqq": {
-      "consecutive_up": 0,
+      "consecutive_up": 1,
       "ath": 759.66,
-      "ath_distance_pct": -17.52,
-      "daily_change_pct": -0.83
+      "ath_distance_pct": -15.89,
+      "daily_change_pct": 1.98
     },
     "schd": {
-      "consecutive_up": 0,
+      "consecutive_up": 1,
       "ath": 36.21,
-      "ath_distance_pct": -8.75,
-      "daily_change_pct": -1.75
+      "ath_distance_pct": -8.4,
+      "daily_change_pct": 0.39
     }
   },
   "volume": {
@@ -237,17 +237,17 @@
       "down_day_avg_vol": 5386682647
     },
     "qqq": {
-      "volume": 42917000,
-      "volume_avg_20d": 55582415,
-      "volume_ratio": 0.77,
-      "up_day_avg_vol": 41317426,
+      "volume": 49334900,
+      "volume_avg_20d": 55264470,
+      "volume_ratio": 0.89,
+      "up_day_avg_vol": 41576054,
       "down_day_avg_vol": 52213346
     },
     "schd": {
-      "volume": 37038400,
-      "volume_avg_20d": 28528165,
-      "volume_ratio": 1.3,
-      "up_day_avg_vol": 24703820,
+      "volume": 35318400,
+      "volume_avg_20d": 29109525,
+      "volume_ratio": 1.21,
+      "up_day_avg_vol": 25046225,
       "down_day_avg_vol": 26358568
     }
   },
