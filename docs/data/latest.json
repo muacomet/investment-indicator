@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:58:20.018465+00:00",
+  "updated_at": "2026-12-18T03:51:34.787675+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -33,9 +33,9 @@
       "note": ""
     },
     "spread_2_10": {
-      "value": 0.19,
-      "change": 0.02,
-      "change_pct": 11.76,
+      "value": 0.18,
+      "change": -0.01,
+      "change_pct": -5.26,
       "signal": "green",
       "note": "역전 시 경기침체 경고"
     },
@@ -131,37 +131,37 @@
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 106.07,
-      "change": -0.56,
-      "change_pct": -0.52,
+      "value": 105.96,
+      "change": -0.66,
+      "change_pct": -0.62,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3713.7,
-      "change": 74.9,
-      "change_pct": 2.06,
+      "value": 3695.0,
+      "change": 56.2,
+      "change_pct": 1.54,
       "signal": "green",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 80.56,
-      "change": 2.22,
-      "change_pct": 2.83,
+      "value": 80.66,
+      "change": 2.32,
+      "change_pct": 2.96,
       "signal": "green",
       "note": ""
     },
     "copper": {
-      "value": 5.48,
-      "change": 0.26,
-      "change_pct": 5.0,
+      "value": 5.46,
+      "change": 0.24,
+      "change_pct": 4.52,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 27548.0,
-      "change": 1299.0,
-      "change_pct": 4.95,
+      "value": 27433.5,
+      "change": 1184.5,
+      "change_pct": 4.51,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
     },
@@ -187,10 +187,10 @@
       "note": ""
     },
     "usdkrw": {
-      "value": 1350.8,
-      "change": 15.1,
-      "change_pct": 1.13,
-      "signal": "red",
+      "value": 1349.9,
+      "change": -0.9,
+      "change_pct": -0.07,
+      "signal": "green",
       "note": "환율 상승 = 원화 약세"
     },
     "kr_delinquency": {
@@ -230,33 +230,26 @@
   },
   "volume": {
     "sp500": {
-      "volume": 3696778000,
-      "volume_avg_20d": 5410366900,
-      "volume_ratio": 0.68,
-      "up_day_avg_vol": 5345249241,
+      "volume": 3752076000,
+      "volume_avg_20d": 5413131800,
+      "volume_ratio": 0.69,
+      "up_day_avg_vol": 5347156068,
       "down_day_avg_vol": 5386682647
     },
     "qqq": {
-      "volume": 56203271,
-      "volume_avg_20d": 55833968,
-      "volume_ratio": 1.01,
-      "up_day_avg_vol": 41835957,
+      "volume": 59438000,
+      "volume_avg_20d": 55995705,
+      "volume_ratio": 1.06,
+      "up_day_avg_vol": 41940303,
       "down_day_avg_vol": 52213346
     },
     "schd": {
-      "volume": 28020590,
-      "volume_avg_20d": 29150544,
-      "volume_ratio": 0.96,
-      "up_day_avg_vol": 25141674,
+      "volume": 28186600,
+      "volume_avg_20d": 29158845,
+      "volume_ratio": 0.97,
+      "up_day_avg_vol": 25146862,
       "down_day_avg_vol": 26486493
     }
   },
-  "calendar": [
-    {
-      "date": "2026-12-16",
-      "event": "FOMC",
-      "desc": "FOMC 결과 발표됨",
-      "days_until": -1
-    }
-  ]
+  "calendar": []
 }
