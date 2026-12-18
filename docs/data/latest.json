@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:51:34.787675+00:00",
+  "updated_at": "2026-12-18T10:18:13.635211+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -131,37 +131,37 @@
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 105.96,
-      "change": -0.66,
-      "change_pct": -0.62,
+      "value": 106.1,
+      "change": 0.05,
+      "change_pct": 0.04,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3695.0,
-      "change": 56.2,
-      "change_pct": 1.54,
-      "signal": "green",
+      "value": 3665.6,
+      "change": -69.0,
+      "change_pct": -1.85,
+      "signal": "yellow",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 80.66,
-      "change": 2.32,
-      "change_pct": 2.96,
+      "value": 80.4,
+      "change": -1.11,
+      "change_pct": -1.36,
       "signal": "green",
       "note": ""
     },
     "copper": {
-      "value": 5.46,
-      "change": 0.24,
-      "change_pct": 4.52,
+      "value": 5.44,
+      "change": 0.03,
+      "change_pct": 0.57,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 27433.5,
-      "change": 1184.5,
-      "change_pct": 4.51,
+      "value": 27526.0,
+      "change": 140.25,
+      "change_pct": 0.51,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
     },
@@ -173,16 +173,16 @@
       "note": ""
     },
     "kr2y": {
-      "value": 3.62,
-      "change": 0.019,
-      "change_pct": 0.53,
+      "value": 3.63,
+      "change": 0.014,
+      "change_pct": 0.39,
       "signal": "yellow",
       "note": ""
     },
     "kr10y": {
-      "value": 3.65,
-      "change": 0.072,
-      "change_pct": 2.02,
+      "value": 3.68,
+      "change": 0.032,
+      "change_pct": 0.88,
       "signal": "yellow",
       "note": ""
     },
@@ -230,10 +230,10 @@
   },
   "volume": {
     "sp500": {
-      "volume": 3752076000,
-      "volume_avg_20d": 5413131800,
-      "volume_ratio": 0.69,
-      "up_day_avg_vol": 5347156068,
+      "volume": 5906370000,
+      "volume_avg_20d": 5520846500,
+      "volume_ratio": 1.07,
+      "up_day_avg_vol": 5421442068,
       "down_day_avg_vol": 5386682647
     },
     "qqq": {
