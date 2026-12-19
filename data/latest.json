@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:43:58.521534+00:00",
+  "updated_at": "2026-12-19T04:21:25.366315+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -102,13 +102,6 @@
       "signal": "yellow",
       "note": "5% 이상 건전"
     },
-    "sp500": {
-      "value": 7301.33,
-      "change": 104.73,
-      "change_pct": 1.46,
-      "signal": "green",
-      "note": ""
-    },
     "nasdaq": {
       "value": 24888.18,
       "change": 468.0,
@@ -164,6 +157,13 @@
       "change_pct": 2.7,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
+    },
+    "sp500": {
+      "value": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "signal": "green",
+      "note": ""
     },
     "kospi": {
       "value": 5150.48,
@@ -237,17 +237,17 @@
       "down_day_avg_vol": 5386682647
     },
     "qqq": {
-      "volume": 62632139,
-      "volume_avg_20d": 55591671,
-      "volume_ratio": 1.13,
-      "up_day_avg_vol": 42477533,
+      "volume": 64045000,
+      "volume_avg_20d": 55662315,
+      "volume_ratio": 1.15,
+      "up_day_avg_vol": 42523109,
       "down_day_avg_vol": 52213346
     },
     "schd": {
-      "volume": 29692960,
-      "volume_avg_20d": 29118723,
+      "volume": 29752600,
+      "volume_avg_20d": 29121705,
       "volume_ratio": 1.02,
-      "up_day_avg_vol": 25288692,
+      "up_day_avg_vol": 25290556,
       "down_day_avg_vol": 26486493
     }
   },
