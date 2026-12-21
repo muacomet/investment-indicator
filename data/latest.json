@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:57:18.656454+00:00",
+  "updated_at": "2026-12-21T11:29:46.679240+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -131,37 +131,37 @@
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 106.3,
-      "change": 0.01,
-      "change_pct": 0.01,
+      "value": 106.14,
+      "change": -0.15,
+      "change_pct": -0.14,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3669.3,
-      "change": -8.6,
-      "change_pct": -0.23,
+      "value": 3662.8,
+      "change": -15.1,
+      "change_pct": -0.41,
       "signal": "yellow",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 81.11,
-      "change": -0.14,
-      "change_pct": -0.17,
+      "value": 80.78,
+      "change": -0.47,
+      "change_pct": -0.58,
       "signal": "green",
       "note": ""
     },
     "copper": {
       "value": 5.51,
-      "change": 0.13,
-      "change_pct": 2.4,
+      "change": 0.12,
+      "change_pct": 2.3,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 28218.75,
-      "change": 848.07,
-      "change_pct": 3.1,
+      "value": 28265.75,
+      "change": 895.07,
+      "change_pct": 3.27,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
     },
@@ -173,28 +173,28 @@
       "note": ""
     },
     "kr2y": {
-      "value": 3.63,
-      "change": 0.014,
-      "change_pct": 0.39,
+      "value": 3.62,
+      "change": -0.012,
+      "change_pct": -0.33,
       "signal": "yellow",
       "note": ""
     },
     "kr10y": {
-      "value": 3.68,
-      "change": 0.032,
-      "change_pct": 0.88,
+      "value": 3.67,
+      "change": -0.006,
+      "change_pct": -0.16,
       "signal": "yellow",
       "note": ""
     },
     "usdkrw": {
-      "value": 1349.9,
-      "change": -0.9,
-      "change_pct": -0.07,
+      "value": 1340.9,
+      "change": -9.0,
+      "change_pct": -0.67,
       "signal": "green",
       "note": "환율 상승 = 원화 약세"
     },
     "kr_delinquency": {
-      "value": 0.41,
+      "value": 0.45,
       "change": 0,
       "change_pct": 0,
       "signal": "green",
