@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:20:54.798065+00:00",
+  "updated_at": "2026-12-22T02:44:37.280792+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -33,9 +33,9 @@
       "note": ""
     },
     "spread_2_10": {
-      "value": 0.17,
+      "value": 0.16,
       "change": -0.01,
-      "change_pct": -5.56,
+      "change_pct": -5.88,
       "signal": "green",
       "note": "역전 시 경기침체 경고"
     },
@@ -118,8 +118,8 @@
     },
     "qqq": {
       "value": 677.99,
-      "change": 0.09,
-      "change_pct": 0.01,
+      "change": 1.27,
+      "change_pct": 0.19,
       "signal": "green",
       "note": "나스닥100 추종 ETF"
     },
@@ -131,37 +131,37 @@
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 106.21,
-      "change": -0.08,
-      "change_pct": -0.07,
+      "value": 106.25,
+      "change": -0.04,
+      "change_pct": -0.04,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3635.8,
-      "change": -42.1,
-      "change_pct": -1.14,
+      "value": 3634.1,
+      "change": -43.8,
+      "change_pct": -1.19,
       "signal": "yellow",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 81.75,
-      "change": 0.5,
-      "change_pct": 0.62,
+      "value": 81.5,
+      "change": 0.25,
+      "change_pct": 0.31,
       "signal": "green",
       "note": ""
     },
     "copper": {
-      "value": 5.49,
-      "change": 0.11,
-      "change_pct": 2.02,
+      "value": 5.5,
+      "change": 0.12,
+      "change_pct": 2.21,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 28178.5,
-      "change": 807.82,
-      "change_pct": 2.95,
+      "value": 28154.5,
+      "change": 783.82,
+      "change_pct": 2.86,
       "signal": "green",
       "note": "나스닥100 선물 실시간"
     },
@@ -187,9 +187,9 @@
       "note": ""
     },
     "usdkrw": {
-      "value": 1340.9,
-      "change": -9.0,
-      "change_pct": -0.67,
+      "value": 1337.2,
+      "change": -3.7,
+      "change_pct": -0.28,
       "signal": "green",
       "note": "환율 상승 = 원화 약세"
     },
@@ -230,25 +230,25 @@
   },
   "volume": {
     "sp500": {
-      "volume": 2970373000,
-      "volume_avg_20d": 5494883650,
+      "volume": 2973489000,
+      "volume_avg_20d": 5495039450,
       "volume_ratio": 0.54,
-      "up_day_avg_vol": 5474899766,
+      "up_day_avg_vol": 5475003633,
       "down_day_avg_vol": 5389725454
     },
     "qqq": {
-      "volume": 42647443,
-      "volume_avg_20d": 51057012,
-      "volume_ratio": 0.84,
-      "up_day_avg_vol": 42604356,
+      "volume": 43504100,
+      "volume_avg_20d": 51117045,
+      "volume_ratio": 0.85,
+      "up_day_avg_vol": 42643087,
       "down_day_avg_vol": 52213346
     },
     "schd": {
-      "volume": 31785832,
-      "volume_avg_20d": 29019436,
+      "volume": 31950500,
+      "volume_avg_20d": 29030495,
       "volume_ratio": 1.1,
-      "up_day_avg_vol": 25321961,
-      "down_day_avg_vol": 26652097
+      "up_day_avg_vol": 25323783,
+      "down_day_avg_vol": 26657243
     }
   },
   "calendar": []
