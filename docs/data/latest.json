@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:42:40.120687+00:00",
+  "updated_at": "2026-12-23T11:58:42.150097+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -110,10 +110,10 @@
       "note": ""
     },
     "nasdaq": {
-      "value": 24745.98,
-      "change": -271.3,
-      "change_pct": -1.08,
-      "signal": "red",
+      "value": 25017.28,
+      "change": 129.1,
+      "change_pct": 0.52,
+      "signal": "green",
       "note": ""
     },
     "qqq": {
@@ -123,47 +123,47 @@
       "signal": "green",
       "note": "나스닥100 추종 ETF"
     },
+    "dxy": {
+      "value": 106.32,
+      "change": 0.16,
+      "change_pct": 0.15,
+      "signal": "green",
+      "note": "6개 주요 통화 대비 달러 가치"
+    },
+    "gold": {
+      "value": 3618.2,
+      "change": 10.9,
+      "change_pct": 0.3,
+      "signal": "green",
+      "note": "안전자산 선호 시 상승"
+    },
+    "wti": {
+      "value": 81.62,
+      "change": -2.72,
+      "change_pct": -3.23,
+      "signal": "yellow",
+      "note": ""
+    },
+    "copper": {
+      "value": 5.46,
+      "change": 0.07,
+      "change_pct": 1.27,
+      "signal": "green",
+      "note": "경기 선행 지표"
+    },
+    "nq_futures": {
+      "value": 27824.0,
+      "change": 9.5,
+      "change_pct": 0.03,
+      "signal": "green",
+      "note": "나스닥100 선물 실시간"
+    },
     "schd": {
       "value": 34.19,
       "change": 0.0,
       "change_pct": 0.0,
       "signal": "red",
       "note": "미국 배당성장 ETF"
-    },
-    "dxy": {
-      "value": 106.27,
-      "change": 0.11,
-      "change_pct": 0.11,
-      "signal": "green",
-      "note": "6개 주요 통화 대비 달러 가치"
-    },
-    "gold": {
-      "value": 3604.8,
-      "change": -31.1,
-      "change_pct": -0.86,
-      "signal": "yellow",
-      "note": "안전자산 선호 시 상승"
-    },
-    "wti": {
-      "value": 83.91,
-      "change": 1.97,
-      "change_pct": 2.4,
-      "signal": "green",
-      "note": ""
-    },
-    "copper": {
-      "value": 5.44,
-      "change": 0.03,
-      "change_pct": 0.48,
-      "signal": "green",
-      "note": "경기 선행 지표"
-    },
-    "nq_futures": {
-      "value": 27693.0,
-      "change": -484.5,
-      "change_pct": -1.72,
-      "signal": "red",
-      "note": "나스닥100 선물 실시간"
     },
     "kospi": {
       "value": 5173.41,
@@ -174,15 +174,15 @@
     },
     "kr2y": {
       "value": 3.56,
-      "change": -0.052,
-      "change_pct": -1.44,
+      "change": -0.006,
+      "change_pct": -0.17,
       "signal": "yellow",
       "note": ""
     },
     "kr10y": {
-      "value": 3.65,
-      "change": -0.02,
-      "change_pct": -0.54,
+      "value": 3.66,
+      "change": 0.009,
+      "change_pct": 0.25,
       "signal": "yellow",
       "note": ""
     },
