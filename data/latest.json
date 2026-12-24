@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:18:14.507037+00:00",
+  "updated_at": "2026-12-24T23:31:27.339409+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -33,9 +33,9 @@
       "note": ""
     },
     "spread_2_10": {
-      "value": 0.17,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "value": 0.19,
+      "change": 0.02,
+      "change_pct": 11.76,
       "signal": "green",
       "note": "역전 시 경기침체 경고"
     },
@@ -237,17 +237,17 @@
       "down_day_avg_vol": 5388764062
     },
     "qqq": {
-      "volume": 18104718,
-      "volume_avg_20d": 44199200,
-      "volume_ratio": 0.41,
-      "up_day_avg_vol": 41883041,
+      "volume": 18437086,
+      "volume_avg_20d": 44231804,
+      "volume_ratio": 0.42,
+      "up_day_avg_vol": 41903418,
       "down_day_avg_vol": 53118764
     },
     "schd": {
-      "volume": 15043554,
-      "volume_avg_20d": 28158402,
-      "volume_ratio": 0.53,
-      "up_day_avg_vol": 25144362,
+      "volume": 15192275,
+      "volume_avg_20d": 28168573,
+      "volume_ratio": 0.54,
+      "up_day_avg_vol": 25150526,
       "down_day_avg_vol": 26947730
     }
   },
