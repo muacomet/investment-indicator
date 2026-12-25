@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:31:27.339409+00:00",
+  "updated_at": "2026-12-25T04:32:48.126008+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -237,17 +237,17 @@
       "down_day_avg_vol": 5388764062
     },
     "qqq": {
-      "volume": 18437086,
-      "volume_avg_20d": 44231804,
+      "volume": 18437100,
+      "volume_avg_20d": 44231805,
       "volume_ratio": 0.42,
       "up_day_avg_vol": 41903418,
       "down_day_avg_vol": 53118764
     },
     "schd": {
-      "volume": 15192275,
-      "volume_avg_20d": 28168573,
+      "volume": 15192300,
+      "volume_avg_20d": 28168575,
       "volume_ratio": 0.54,
-      "up_day_avg_vol": 25150526,
+      "up_day_avg_vol": 25150527,
       "down_day_avg_vol": 26947730
     }
   },
