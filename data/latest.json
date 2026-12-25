@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:32:48.126008+00:00",
+  "updated_at": "2026-12-25T11:55:32.163245+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -152,9 +152,9 @@
       "note": ""
     },
     "copper": {
-      "value": 5.51,
-      "change": 0.1,
-      "change_pct": 1.89,
+      "value": 5.45,
+      "change": 0.04,
+      "change_pct": 0.81,
       "signal": "green",
       "note": "경기 선행 지표"
     },
@@ -230,10 +230,10 @@
   },
   "volume": {
     "sp500": {
-      "volume": 1107468000,
-      "volume_avg_20d": 5296910400,
-      "volume_ratio": 0.21,
-      "up_day_avg_vol": 5392073483,
+      "volume": 2065920000,
+      "volume_avg_20d": 5344833000,
+      "volume_ratio": 0.39,
+      "up_day_avg_vol": 5422991290,
       "down_day_avg_vol": 5388764062
     },
     "qqq": {
