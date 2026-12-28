@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:48:49.579313+00:00",
+  "updated_at": "2026-12-28T04:40:54.316269+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -131,38 +131,38 @@
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 106.06,
-      "change": -0.31,
-      "change_pct": -0.29,
+      "value": 106.35,
+      "change": 0.29,
+      "change_pct": 0.27,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3646.7,
-      "change": 28.1,
-      "change_pct": 0.78,
-      "signal": "green",
+      "value": 3608.0,
+      "change": -38.7,
+      "change_pct": -1.06,
+      "signal": "yellow",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 80.93,
-      "change": -0.36,
-      "change_pct": -0.44,
+      "value": 80.99,
+      "change": 0.06,
+      "change_pct": 0.07,
       "signal": "green",
       "note": ""
     },
     "copper": {
-      "value": 5.45,
-      "change": 0.04,
-      "change_pct": 0.81,
+      "value": 5.48,
+      "change": 0.03,
+      "change_pct": 0.47,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 28272.5,
-      "change": 130.0,
-      "change_pct": 0.46,
-      "signal": "green",
+      "value": 28091.25,
+      "change": -181.25,
+      "change_pct": -0.64,
+      "signal": "red",
       "note": "나스닥100 선물 실시간"
     },
     "kospi": {
@@ -187,10 +187,10 @@
       "note": ""
     },
     "usdkrw": {
-      "value": 1338.2,
-      "change": 0.6,
-      "change_pct": 0.04,
-      "signal": "yellow",
+      "value": 1335.4,
+      "change": -2.8,
+      "change_pct": -0.21,
+      "signal": "green",
       "note": "환율 상승 = 원화 약세"
     },
     "kr_delinquency": {
