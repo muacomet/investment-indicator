@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:05:00.338035+00:00",
+  "updated_at": "2026-12-29T05:51:28.603095+00:00",
   "phase": {
     "status": "buy",
     "score": 2,
@@ -131,38 +131,38 @@
       "note": "미국 배당성장 ETF"
     },
     "dxy": {
-      "value": 106.41,
-      "change": 0.35,
-      "change_pct": 0.33,
+      "value": 106.46,
+      "change": 0.06,
+      "change_pct": 0.05,
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
     "gold": {
-      "value": 3607.0,
-      "change": -39.7,
-      "change_pct": -1.09,
-      "signal": "yellow",
+      "value": 3618.4,
+      "change": 15.3,
+      "change_pct": 0.42,
+      "signal": "green",
       "note": "안전자산 선호 시 상승"
     },
     "wti": {
-      "value": 80.12,
-      "change": -0.81,
-      "change_pct": -1.0,
+      "value": 80.94,
+      "change": 1.05,
+      "change_pct": 1.31,
       "signal": "green",
       "note": ""
     },
     "copper": {
-      "value": 5.48,
-      "change": 0.02,
-      "change_pct": 0.4,
+      "value": 5.47,
+      "change": 0.07,
+      "change_pct": 1.38,
       "signal": "green",
       "note": "경기 선행 지표"
     },
     "nq_futures": {
-      "value": 28201.0,
-      "change": -71.5,
-      "change_pct": -0.25,
-      "signal": "red",
+      "value": 28210.75,
+      "change": 26.0,
+      "change_pct": 0.09,
+      "signal": "green",
       "note": "나스닥100 선물 실시간"
     },
     "kospi": {
@@ -187,10 +187,10 @@
       "note": ""
     },
     "usdkrw": {
-      "value": 1335.4,
-      "change": -2.8,
-      "change_pct": -0.21,
-      "signal": "green",
+      "value": 1336.7,
+      "change": 1.3,
+      "change_pct": 0.1,
+      "signal": "yellow",
       "note": "환율 상승 = 원화 약세"
     },
     "kr_delinquency": {
@@ -230,24 +230,24 @@
   },
   "volume": {
     "sp500": {
-      "volume": 1866570000,
-      "volume_avg_20d": 5291354000,
-      "volume_ratio": 0.35,
+      "volume": 3919760000,
+      "volume_avg_20d": 5394013500,
+      "volume_ratio": 0.73,
       "up_day_avg_vol": 5422991290,
-      "down_day_avg_vol": 5295281290
+      "down_day_avg_vol": 5361513225
     },
     "qqq": {
-      "volume": 27203225,
-      "volume_avg_20d": 43816781,
-      "volume_ratio": 0.62,
+      "volume": 28122900,
+      "volume_avg_20d": 43862765,
+      "volume_ratio": 0.64,
       "up_day_avg_vol": 42382487,
-      "down_day_avg_vol": 52648707
+      "down_day_avg_vol": 52678374
     },
     "schd": {
-      "volume": 26903380,
-      "volume_avg_20d": 28759554,
+      "volume": 26976200,
+      "volume_avg_20d": 28763195,
       "volume_ratio": 0.94,
-      "up_day_avg_vol": 25202081,
+      "up_day_avg_vol": 25204223,
       "down_day_avg_vol": 26968771
     }
   },
