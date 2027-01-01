@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:16:21.718389+00:00",
+  "updated_at": "2027-01-01T13:52:17.711255+00:00",
   "phase": {
     "status": "buy",
     "score": 3,
@@ -151,6 +151,13 @@
       "change_pct": 5.91,
       "signal": "yellow",
       "note": ""
+    },
+    "copper": {
+      "value": 5.98,
+      "change": 0.55,
+      "change_pct": 10.11,
+      "signal": "green",
+      "note": "경기 선행 지표"
     },
     "nq_futures": {
       "value": 27493.25,
