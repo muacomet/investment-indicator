@@ -1,13 +1,12 @@
 {
-  "updated_at": "2027-01-01T20:36:47.209014+00:00",
+  "updated_at": "2027-01-02T01:34:19.835673+00:00",
   "phase": {
     "status": "buy",
-    "score": 3,
+    "score": 2,
     "reasons": [
       "VIX 16.8 안정 (추가 하락 여력 제한)",
       "RRP 22.3B$ 소진 (유동성 시장 유입)",
       "10Y-기준금리 스프레드 0.81% 정상 (경기 확장)",
-      "금·국채 동반 상승 (안전자산 선호 → 바닥 신호)",
       "M2 증가 추세 (유동성 확대)"
     ]
   },
@@ -138,19 +137,19 @@
       "signal": "green",
       "note": "6개 주요 통화 대비 달러 가치"
     },
-    "gold": {
-      "value": 3596.7,
-      "change": 63.1,
-      "change_pct": 1.79,
-      "signal": "green",
-      "note": "안전자산 선호 시 상승"
-    },
     "wti": {
       "value": 80.87,
       "change": 4.51,
       "change_pct": 5.91,
       "signal": "yellow",
       "note": ""
+    },
+    "copper": {
+      "value": 5.98,
+      "change": 0.55,
+      "change_pct": 10.11,
+      "signal": "green",
+      "note": "경기 선행 지표"
     },
     "nq_futures": {
       "value": 27493.25,
